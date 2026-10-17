@@ -6,4 +6,4 @@ Parrot Browser is a privacy-focused browser based on Firefox. This wiki contains
 
 ## Pages
 
-- [Built-in Extensions & Themes](Built-in-Extensions-and-Themes)
+- [Built-in Extensions & Themes](Built-in-Extensions-&-Themes)
