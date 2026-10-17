@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/BentendoYT/Parrot-Browser/main/patches/pref-pane/category-librewolf.svg" width="256px" align="right">
+<img src="https://raw.githubusercontent.com/BentendoYT/Parrot-Browser/main/patches/pref-pane/category-librewolf.svg" width="220px" align="right">
 
 # Parrot Browser Wiki
 
