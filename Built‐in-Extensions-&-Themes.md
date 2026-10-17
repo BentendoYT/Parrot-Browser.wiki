@@ -1,4 +1,4 @@
-Some components of Parrot Browser, such as **uBlock Origin** and the **custom Parrot Dark Theme**, are built in and cannot be uninstalled through the browser's standard interface. This is intentional and helps maintain a consistent, privacy-focused browsing experience.
+Some components of Parrot Browser, such as **uBlock Origin** and the custom **Parrot Dark Theme**, are built in and cannot be uninstalled through the browser's standard interface. This is intentional and helps maintain a consistent, privacy-focused browsing experience.
 
 **Example:**
 
