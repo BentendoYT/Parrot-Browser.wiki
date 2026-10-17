@@ -2,7 +2,7 @@ Some components of Parrot Browser, such as **uBlock Origin** and the custom **Pa
 
 **Example:**
 
-<img width="841" height="223" alt="image" src="https://github.com/user-attachments/assets/d8a16161-c0aa-4e47-b9de-b4b58056fa3e" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/d8a16161-c0aa-4e47-b9de-b4b58056fa3e" />
 
 ---
 
