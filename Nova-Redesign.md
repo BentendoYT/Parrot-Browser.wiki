@@ -13,4 +13,4 @@ The browser will switch back to the previous interface.
 
 For more information about the design changes in Firefox, see Mozilla's official article:
 
-- [[The New Firefox Design](https://blog.mozilla.org/en/firefox/new-firefox-design/)](https://blog.mozilla.org/en/firefox/new-firefox-design/)
+- [The New Firefox Design](https://blog.mozilla.org/en/firefox/new-firefox-design/)
