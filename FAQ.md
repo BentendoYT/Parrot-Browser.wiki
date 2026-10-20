@@ -101,6 +101,12 @@ Fingerprinting protections try to reduce how much identifying information websit
 
 No browser can guarantee that every form of fingerprinting is prevented.
 
+### Why isn't First Party Isolation (FPI) enabled by default?
+
+Parrot uses Dynamic First Party Isolation (dFPI) instead of FPI. The two mechanisms do not work well together. dFPI is a newer implementation that generally causes fewer website compatibility issues and is included with Strict Tracking Protection.
+
+With dFPI enabled, containers and container extensions are generally unnecessary for isolating cookies and other site data. However, containers can still be useful if you want to separate multiple accounts or browsing sessions on the same website.
+
 ### Should I install many extensions?
 
 Generally, no. Every extension adds code, permissions, and potential compatibility or security issues. Some extensions can also make your browser configuration more distinctive.
