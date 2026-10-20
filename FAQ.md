@@ -141,6 +141,22 @@ Graphics capabilities can contribute to browser fingerprinting, but disabling We
 
 If a trusted website stops working, check whether its functionality requires WebGL before changing broader privacy settings.
 
+### How do I toggle JavaScript JIT per site?
+
+To enable or disable JavaScript Just-In-Time (JIT) compilation for a specific website, click the shield icon in the address bar and toggle **Enable JavaScript JIT**. This permission applies to the website's apex domain and all its subdomains.
+
+Disabling JIT can reduce the attack surface by preventing JavaScript from using JIT compilation. However, JavaScript may run more slowly, and WebAssembly will not function when JIT is disabled.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/a06218aa-f48c-4b06-a761-6741df6b3c4a" />
+
+You can also view and manage configured JIT permissions under **Settings > Permission and Data > Permissions > JavaScript JIT**.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/1d0a13e5-e7d7-49d5-bf2c-14550c5fc2b1" />
+
+To disable JIT by default for all websites, go to **Privacy and Security > Additional Protections > Disable JavaScript JIT by default**.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/e06e5135-e8fb-42ce-b1b8-bcc21f3fefc7" />
+
 ### Why do some websites display broken or striped images?
 
 Some websites rely on browser graphics APIs, including canvas, to process or display images. Fingerprinting protections or blocked permissions may interfere with those operations.
