@@ -2,13 +2,12 @@
 
 **Getting Started**
 - [[Home]]
-- [[Installation]]
+- [Getting Started](https://github.com/BentendoYT/Parrot-Browser/wiki/Getting-Started)
 - [[FAQ]]
 
 **Privacy & Security**
-- [[Privacy]]
-- [[Security]]
-- [[Recommended Add-ons]]
+- [[Privacy & Security]]
+- [Recommended Add-ons](https://github.com/BentendoYT/Parrot-Browser/wiki/Recommended%E2%80%90Add%E2%80%90ons)
 
 **Help**
 - [[Troubleshooting]]
