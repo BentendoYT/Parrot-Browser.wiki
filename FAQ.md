@@ -107,7 +107,12 @@ Generally, no. Every extension adds code, permissions, and potential compatibili
 
 Install only extensions you genuinely need, obtain them from trusted sources, and review their permissions. Keep them updated and remove extensions you no longer use.
 
-See the **Recommended Add-ons** page for suggestions.
+See the [Recommended Add-ons](https://github.com/BentendoYT/Parrot-Browser/wiki/Recommended%E2%80%90Add%E2%80%90ons) page for suggestions.
+
+### Why is the built-in password manager disabled?
+Parrot's built-in password manager is available if you prefer to use it. However, we recommend using a dedicated password manager that better suits your security needs and preferences.
+
+Consider one of the options listed on the [Recommended Add-ons](https://github.com/BentendoYT/Parrot-Browser/wiki/Recommended%E2%80%90Add%E2%80%90ons) page for additional password management solutions.
 
 ### How do I install an extension if the official store is unavailable?
 
