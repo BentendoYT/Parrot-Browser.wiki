@@ -200,6 +200,22 @@ This can happen when cookies or site data are removed on shutdown, when you use 
 
 Check your history and data-clearing settings, as well as any site-specific exceptions. Some websites also expire sessions independently of your browser configuration.
 
+### How do I stay logged into specific websites?
+
+To stay logged in to specific websites, add an exception under Settings > Privacy & Security > History > Manage Exceptions. Add the exception before logging in, and include both the http and https versions of the domain.
+
+For example, if you want to stay logged in to www.example.com, enter example.com and select Allow. Both protocol versions should appear in the list. Save your changes before logging in.
+
+You can also add the current website directly from the address bar. Click the shield icon and enable Always store cookies/data for this site. To remove the exception later, disable the same option.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2c4f24cf-e636-46ad-ad44-9350eed61d37" />
+
+### Why does Parrot force light theme?
+
+This is one of the privacy measures that comes with RFP (Resist Fingerprinting). If you care about fingerprinting protection, you should **never** alter RFP behavior in any way.
+
+If you still want a dark theme for web content, Parrot comes with the **Dark Reader** extension preinstalled, which applies a dark theme to websites automatically.
+
 ### Why is session restore not working?
 
 Session restoration depends on the browser's session settings and whether the necessary session data is retained.
