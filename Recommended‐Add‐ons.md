@@ -1,5 +1,3 @@
-# Recommended Add-ons
-
 Parrot includes built-in privacy features and preinstalled extensions for content blocking and dark mode. For most users, these are sufficient, as additional extensions can increase resource usage and security risks. Advanced users may install additional extensions for specific needs, but we recommend keeping your setup minimal.
 
 Every extension adds code, permissions, and potential security risks. Install only extensions you need, and obtain them from trusted sources.
