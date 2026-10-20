@@ -247,6 +247,31 @@ Some streaming services require DRM support. Enabling it can increase compatibil
 
 Only enable DRM if you need it for a service you trust. Check Parrot's settings and documentation for the supported configuration in your version.
 
+### How do I allow playback of DRM-controlled content? When should I allow it?
+
+By default, Parrot disables support for playback of DRM-controlled content due to privacy, security, and [freedom](https://www.eff.org/issues/drm) concerns.
+
+DRM can expose unique client IDs and system information, such as your CPU, operating system, device, and installed Content Decryption Modules (CDMs). This information can contribute to browser fingerprinting and tracking. DRM also increases the browser's attack surface.
+
+While most websites work without DRM, some streaming services require it for media playback.
+
+You can enable DRM support under **Settings > General > Digital Rights Management (DRM) Content**.
+
+When DRM is enabled, Parrot also provides a permission to control whether individual websites can use it. We recommend allowing DRM playback only on websites that require it to function correctly.
+
+Some websites and services that may require DRM for media playback include:
+
+- Amazon Prime Video
+- Apple TV
+- Disney+
+- HBO Max
+- Hulu
+- Netflix
+- Peacock
+- Plex
+- Sling
+- Spotify
+
 ### Why is the browser displaying a certificate or TLS error?
 
 Certificate and TLS errors can indicate an expired certificate, an incorrectly configured website, an incorrect system clock, or a connection being intercepted by another program or network device.
